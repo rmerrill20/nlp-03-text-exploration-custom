@@ -1,5 +1,8 @@
 """nlp_corpus_explore.py - Module 3 Script.
 
+## Ronni Merrill
+2026 November
+
 Purpose
 
   Perform exploratory analysis of a small, controlled text corpus.

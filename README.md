@@ -22,7 +22,7 @@ Third project in the Web Mining and Applied NLP course.
 
 Technical Change: Add a comparison of the top 5 tokens
 for every category instead of visualizing only the
-dog category. 
+dog category.
 
 This project introduces exploratory text analysis.
 
